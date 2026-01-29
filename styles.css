@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url("assets/fonts/DMSans-VariableFont_opsz\,wght.ttf") format("truetype");
+  font-weight: 100 900; /* Rango de pesos si es variable */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DMSansItalic";
+  src: url("assets/fonts/DMSans-Italic-VariableFont_opsz\,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+main {
+  font-family: "DMSans", sans-serif;
+  background-color: #ece5e5;
+}
+
+.social-media {
+  background-color: #7651dc;
+}
+
+.social-media h2 {
+  font-size: 3rem
+}
+
+.social-media p {
+  font-size: 1.5rem;
+}
+
+.manage {
+  background-color: #ffffff;
+}
+
+.manage h2 {
+  font-size: 2rem;
+}
+
+.maintain {
+  background-color: #ffcc69;
+  max-width: 100%;
+  text-align: left;
+}
+
+.maintain img {
+  max-width: 300px;
+}
+
+.maintain h2 {
+  font-size: 2rem;
+}
+
+.schedule {
+  background-color: #dcd1fc;
+}
+
+.schedule h2 {
+  font-size: 2.2rem;
+}
+
+.schedule img {
+  max-width: 300px;;
+}
+
+.schedule p {
+  font-size: 1.2rem;
+}
+
+.followers {
+    background-color: #7651dc;
+}
+
+.followers h2 {
+  font-size: 2rem;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.followers img {
+  max-width: 350px;
+}
+
+.audience h2{
+    font-size: 3.5rem;
+}
+
+.audience p {
+    font-size: 1.5rem;
+}
+
+.audience img{
+    max-width: 300px;
+}
+
+.create-post {
+  background-color: #faeee2;
+}
+.create-post h2{
+  font-size: 3rem;
+}
+
+.create-post span{
+    font-family: "DMSansItalic", sans-serif;
+    color: #7651dc;
+}
+
+.using-ai {
+  background-color: #ffcc69;
+  align-self: flex-start;
+  width: 100%;
+  text-align: left;
+}
+
+.using-ai  h2{
+  font-size: 3rem;
+}
+
+.social-media,
+.create-post,
+.using-ai {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.bento-grid > div {
+  min-height: 220px;
+  align-self: stretch;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bento-grid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.bento-grid img {
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media (min-width: 992px) { 
+
+    .bento-grid { 
+        display: grid; 
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas: 
+        "create social social schedule" 
+        "using manage maintain schedule" 
+        "using audience followers followers";
+        gap: 1.5rem; 
+    } 
+
+    .social-media { 
+        grid-area: social; 
+    } 
+
+    .manage { 
+        grid-area: manage; 
+    } 
+    
+    .maintain { 
+        grid-area: maintain; 
+    } 
+    
+    .schedule { 
+        grid-area: schedule; 
+    } 
+    
+    .audience { 
+        grid-area: audience; 
+    } 
+    
+    .followers { 
+        grid-area: followers; 
+    } 
+    
+    .create-post {
+        grid-area: create; 
+    } 
+    
+    .using-ai { 
+        grid-area: using; 
+    }
+}
